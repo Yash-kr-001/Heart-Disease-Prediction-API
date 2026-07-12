@@ -1,0 +1,17 @@
+{
+    "age": 63,
+    "trestbps": 145,
+    "chol": 233,
+    "thalch": 150,
+    "oldpeak": 2.3,
+    "sex_Male": true,
+    "cp_atypical angina": false,
+    "cp_non-anginal": false,
+    "cp_typical angina": false,
+    "fbs_True": true,
+    "restecg_normal": false,
+    "restecg_st-t abnormality": false,
+    "exang_True": false,
+    "slope_flat": false,
+    "slope_upsloping": false
+}
